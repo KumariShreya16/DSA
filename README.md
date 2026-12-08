@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/KumariShreya16/DSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
 | [2594-minimum-time-to-repair-cars](https://github.com/KumariShreya16/DSA/tree/master/2594-minimum-time-to-repair-cars) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KumariShreya16/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KumariShreya16/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KumariShreya16/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KumariShreya16/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Math
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/KumariShreya16/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KumariShreya16/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/KumariShreya16/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KumariShreya16/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
