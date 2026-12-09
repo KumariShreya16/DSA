@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KumariShreya16/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KumariShreya16/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/KumariShreya16/DSA/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/KumariShreya16/DSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
 | [2594-minimum-time-to-repair-cars](https://github.com/KumariShreya16/DSA/tree/master/2594-minimum-time-to-repair-cars) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KumariShreya16/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/KumariShreya16/DSA/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/KumariShreya16/DSA/tree/master/1768-merge-strings-alternately) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/KumariShreya16/DSA/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/KumariShreya16/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/KumariShreya16/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/KumariShreya16/DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/KumariShreya16/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [1140-stone-game-ii](https://github.com/KumariShreya16/DSA/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/KumariShreya16/DSA/tree/master/1248-count-number-of-nice-subarrays) |
+| [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Two Pointers
 |  |
 | ------- |
