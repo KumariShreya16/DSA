@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/KumariShreya16/DSA/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2414-length-of-the-longest-alphabetical-continuous-substring](https://github.com/KumariShreya16/DSA/tree/master/2414-length-of-the-longest-alphabetical-continuous-substring) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
+| [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/KumariShreya16/DSA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/KumariShreya16/DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/KumariShreya16/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/KumariShreya16/DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/KumariShreya16/DSA/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/KumariShreya16/DSA/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/KumariShreya16/DSA/tree/master/0678-valid-parenthesis-string) |
+| [2734-lexicographically-smallest-string-after-substring-operation](https://github.com/KumariShreya16/DSA/tree/master/2734-lexicographically-smallest-string-after-substring-operation) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/KumariShreya16/DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/KumariShreya16/DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Number Theory
