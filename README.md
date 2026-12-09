@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/KumariShreya16/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KumariShreya16/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KumariShreya16/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/KumariShreya16/DSA/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/KumariShreya16/DSA/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/KumariShreya16/DSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/KumariShreya16/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1510-stone-game-iv](https://github.com/KumariShreya16/DSA/tree/master/1510-stone-game-iv) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KumariShreya16/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/KumariShreya16/DSA/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2739-total-distance-traveled](https://github.com/KumariShreya16/DSA/tree/master/2739-total-distance-traveled) |
 | [3024-type-of-triangle](https://github.com/KumariShreya16/DSA/tree/master/3024-type-of-triangle) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/KumariShreya16/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
