@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/KumariShreya16/DSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
 | [2594-minimum-time-to-repair-cars](https://github.com/KumariShreya16/DSA/tree/master/2594-minimum-time-to-repair-cars) |
+| [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/KumariShreya16/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KumariShreya16/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KumariShreya16/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KumariShreya16/DSA/tree/master/3875-construct-uniform-parity-array-i) |
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/KumariShreya16/DSA/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/KumariShreya16/DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/KumariShreya16/DSA/tree/master/2559-count-vowel-strings-in-ranges) |
+| [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/KumariShreya16/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 ## Two Pointers
 |  |
 | ------- |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/KumariShreya16/DSA/tree/master/0692-top-k-frequent-words) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/KumariShreya16/DSA/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/KumariShreya16/DSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
+| [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/KumariShreya16/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/KumariShreya16/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [2594-minimum-time-to-repair-cars](https://github.com/KumariShreya16/DSA/tree/master/2594-minimum-time-to-repair-cars) |
+| [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/KumariShreya16/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 ## Nim Game
 |  |
 | ------- |
