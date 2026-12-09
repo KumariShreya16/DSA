@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2594-minimum-time-to-repair-cars](https://github.com/KumariShreya16/DSA/tree/master/2594-minimum-time-to-repair-cars) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/KumariShreya16/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KumariShreya16/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3024-type-of-triangle](https://github.com/KumariShreya16/DSA/tree/master/3024-type-of-triangle) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KumariShreya16/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KumariShreya16/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KumariShreya16/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/KumariShreya16/DSA/tree/master/1510-stone-game-iv) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/KumariShreya16/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2739-total-distance-traveled](https://github.com/KumariShreya16/DSA/tree/master/2739-total-distance-traveled) |
+| [3024-type-of-triangle](https://github.com/KumariShreya16/DSA/tree/master/3024-type-of-triangle) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/KumariShreya16/DSA/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/KumariShreya16/DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/KumariShreya16/DSA/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2545-sort-the-students-by-their-kth-score](https://github.com/KumariShreya16/DSA/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2580-count-ways-to-group-overlapping-ranges](https://github.com/KumariShreya16/DSA/tree/master/2580-count-ways-to-group-overlapping-ranges) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/KumariShreya16/DSA/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
+| [3024-type-of-triangle](https://github.com/KumariShreya16/DSA/tree/master/3024-type-of-triangle) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -389,4 +392,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/KumariShreya16/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/KumariShreya16/DSA/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
