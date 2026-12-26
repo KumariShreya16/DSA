@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/KumariShreya16/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3024-type-of-triangle](https://github.com/KumariShreya16/DSA/tree/master/3024-type-of-triangle) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/KumariShreya16/DSA/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/KumariShreya16/DSA/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KumariShreya16/DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KumariShreya16/DSA/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Math
